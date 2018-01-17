@@ -1,7 +1,3 @@
-This website is an unofficial, educational, information resource. This website is no way linked to Lucasfilm Ltd., Walt Disney, or Twentieth Century Fox. The Official Star Wars site can be found at www.starwars.com.
-
-Any views about Star Wars or any part of the Star Wars universe are the personal views of the webmaster, and not the views of any other third parties. The producers of the films do not necessarily share the views and opinions expressed by the webmaster. All Star Wars images and sounds that are used on this site are captured from Star Wars media owned by the webmaster. This site neither practices nor endorses piracy.
-
 STAR WARS © 1977 Twentieth Century Fox Film Corporation. All rights reserved. TM & © 1977 Lucasfilm Ltd. THE EMPIRE STRIKES BACK TM & © 1980 Lucasfilm Ltd. (LFL) All rights reserved. RETURN OF THE JEDI TM & © 1983 Lucasfilm Ltd. (LFL) All rights reserved. "Twentieth Century Fox", "Fox" and their associated logos are property of Twentieth Century Fox Film Corporation. All rights reserved.
 
 Lucasfilm, the Lucasfilm logo, STAR WARS and all related characters, names and indicia are trademarks of & copyright © 2012 Lucasfilm Ltd. All rights reserved. , or their respective trademark and copyright holders.
